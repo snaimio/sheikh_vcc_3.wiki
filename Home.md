@@ -31,6 +31,8 @@ This FamSync AI application is built with a focus on core web fundamentals and a
 * **Performance Tracking:** Integrated visual indicators to monitor completed tasks vs. pending goals.
 * **Intersection Observer Animations:** High-performance scroll-triggered animations to enhance visual engagement during interaction.
 
+---
+
 ## 🛠️ Technology Stack & Architecture
 
 This section provides a high-level overview of the technologies and patterns used:
