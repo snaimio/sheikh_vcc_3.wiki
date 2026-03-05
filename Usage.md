@@ -1,10 +1,8 @@
-# 📖 System Usage & Operating Instructions
+# 🤖 How to Use FamSync AI & Operating Instructions
 
 **FamSync AI** converts everyday family management into a **predictive digital assistant**.
 
 ---
-
-# 🤖 How to Use FamSync AI
 
 1. **Events:** Integrate school meetings or appointments into the master calendar.
 2. **Tasks:** Create chore lists and assign them to specific family members.
