@@ -8,12 +8,12 @@ This project represents the culmination of research, design, and technical devel
 
 ## 🏆 Lead Developers & AI Specialists
 
-| Role                  | Contributor      | Affiliation / Designation                        |
-|----------------------|-----------------|-------------------------------------------------|
-| **Primary Architect** | Sheikh Naim      | Entry-Level Mobile Web Developer               |
-| **AI Specialist**     | Sheikh Naim      | triOS College Student (Class of 2026)          |
-| **Faculty Advisors**  | Prof. Jane Doe   | triOS College — AI & Mobile Development Mentor |
-|                       | Prof. John Smith | triOS College — Academic Guidance & Curriculum |
+| Role                  | Contributor          | Affiliation / Designation                        |
+|----------------------|--------------------|-------------------------------------------------|
+| **Primary Architect** | Sheikh Naim        | Entry-Level Mobile Web Developer               |
+| **AI Specialist**     | Sheikh Naim        | triOS College Student (Class of 2026)          |
+| **Faculty Mentor**    | Prof. Michael Lewis | triOS College — AI & Mobile Development Mentor |
+| **Dean / Academic Guide** | Jason Eckart    | triOS College — Academic Guidance & Curriculum |
 
 <details>
 <summary>💡 Notes on Contributions</summary>
@@ -29,13 +29,13 @@ This project represents the culmination of research, design, and technical devel
 
 ## 🛠️ Tools & Technologies
 
-| Layer         | Technology         | Purpose                                           |
-|---------------|------------------|-------------------------------------------------|
-| **Intelligence** | Predictive AI Logic | Heuristic and neural scheduling models          |
-| **Design**       | Figma             | High-fidelity UI/UX prototyping                 |
-| **Documentation** | Lucy AI          | Assisted in generating technical wiki content  |
-| **Version Control** | GitHub & VS Code | Repository management and collaboration        |
-| **Frameworks**  | Mobile Web Frameworks | Real-time, cross-device persistence           |
+| Layer             | Technology           | Purpose                                           |
+|------------------|--------------------|-------------------------------------------------|
+| **Intelligence**  | Predictive AI Logic | Heuristic and neural scheduling models          |
+| **Design**        | Figma               | High-fidelity UI/UX prototyping                 |
+| **Documentation** | Lucy AI             | Assisted in generating technical wiki content  |
+| **Version Control** | GitHub & VS Code  | Repository management and collaboration        |
+| **Frameworks**    | Mobile Web Frameworks | Real-time, cross-device persistence          |
 
 <details>
 <summary>⚡ Special Notes</summary>
@@ -53,7 +53,7 @@ This project represents the culmination of research, design, and technical devel
 * **Open Source Community** – Providing libraries and inspiration for real-time sync logic  
 * **Beta Testers** – Contributing initial datasets for predictive AI calibration  
 * **triOS Peers** – Fostering collaboration and innovation in the AI development environment  
-* **Faculty Mentors** – Professors Jane Doe & John Smith for guidance and curriculum support  
+* **Faculty Mentors** – Professors Michael Lewis & Jason Eckart for guidance and curriculum support  
 
 ---
 
