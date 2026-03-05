@@ -41,6 +41,6 @@ Usage of this software is subject to the terms found in our **[License File](htt
 
 ---
 <p align="center">
-  <b>FamSync AI Wiki | Usage</b> <br>
+  <b>FamSync AI Documentation Hub</b> <br>
   Developed by Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
 </p>
