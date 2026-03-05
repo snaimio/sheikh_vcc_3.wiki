@@ -1,23 +1,24 @@
 # 🛠️ Installation & Deployment Guide
 
-Follow these technical steps to deploy the **FamSync AI** environment for your household.
+Follow these precise technical steps to deploy the **FamSync AI** environment for your household. These procedures ensure the **Predictive Intelligence** engine is correctly calibrated and the cloud synchronization remains stable.
 
 ---
 
-### 📡 Phase 1: Local Environment Setup
-1. **Clone the Repository:** Download the source code from the primary GitHub repository to your local development environment.
-2. **Dependency Management:** Run the installation command for your specific mobile framework to ensure all AI logic libraries are present.
+### 📡 Phase 1: Environment Setup
+1. **Clone & Install:** Download the application source code from the project repository to your local development environment.
+2. **Master Account:** Establish your secure master family administrative profile to manage global data permissions.
 
-### 🔐 Phase 2: Administrative Security
-1. **Establish Administrative Profile:** Create a secure master family account to manage global permissions and data privacy.
-2. **Network Sync:** Invite family members via secure, encrypted tokens to join the shared planning environment.
+### 🔐 Phase 2: Network & Connectivity
+3. **Network:** Invite family members via secure, encrypted tokens to join the shared planning environment.
+4. **Link:** Enable calendar synchronization for Google and Apple (iCloud) to provide full schedule coverage for the AI analysis engine.
 
-### 🧠 Phase 3: Intelligence Integration
-1. **Calendar Integration:** Link existing Google or Apple calendars to allow the AI engine to analyze current schedules and identify conflicts.
-2. **System Calibration:** Configure notification thresholds and predictive reminder preferences to match your family's pace.
+### 🧠 Phase 3: Engine Calibration
+5. **Calibrate:** Customize the AI reminder preferences and notification thresholds to match your household's specific needs.
+
+**System Note:** After the final calibration step, the planner will begin organizing family schedules automatically through its learned behavioral models.
 
 ---
 <p align="center">
   <b>FamSync AI Documentation Hub</b> <br>
-  Developed by- Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
+  Developed by Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
 </p>
