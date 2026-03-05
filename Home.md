@@ -20,6 +20,38 @@ A smart **digital assistant** designed to help families organize schedules, task
 
 ---
 
+## ✨ Core Features
+
+This TODO application is built with a focus on core web fundamentals and advanced modern features:
+
+* **Responsive, Mobile-First Design:** Optimized to provide a seamless user experience from smartphones and tablets to desktop monitors.
+* **Intuitive UI:** Minimalist and accessible interface that reduces cognitive load, allowing users to focus on their priorities.
+* **Full CRUD Functionality:** Easily Create, Read, Update, and Delete tasks and task categories.
+* **Real-time Interaction:** Fast, client-side updates that make task management feel fluid and responsive.
+* **Performance Tracking:** Integrated visual indicators to monitor completed tasks vs. pending goals.
+* **Intersection Observer Animations:** High-performance scroll-triggered animations to enhance visual engagement during interaction.
+
+## 🛠️ Technology Stack & Architecture
+
+This section provides a high-level overview of the technologies and patterns used:
+
+| Layer | Component | Description |
+| :--- | :--- | :--- |
+| **Frontend** | Semantic HTML5 & CSS3 | Ensuring accessibility and a native app feel on all platforms. |
+| **Interaction** | Modern ES6+ JavaScript | Powers the core client-side features and API communication. |
+| **Deployment** | GitHub Pages & Vercel | Seamless CI/CD pipelines for automated testing and hosting. |
+| **Design** | Figma Prototyping | The user experience and visual design were meticulously planned and tested. |
+| **Workflow** | Agile/Scrum | Tasks are managed in iterative sprints using GitHub Project Boards. |
+
+### 🧠 An AI-Accelerated Workflow
+
+This project is unique in its deliberate integration of AI tools at every stage. In alignment with our curriculum at triOS, AI assistants were used to:
+1.  **Optimize Code:** Refactoring logic for better performance and readability.
+2.  **Enhance Troubleshooting:** Accelerating bug identification during development.
+3.  **Refine Documentation:** Helping to draft clear and concise technical explanations, like the ones in this Wiki.
+
+---
+
 ## 🌌 Project Vision & Intelligence
 
 **FamSync AI** is a digital assistant that **orchestrates daily household life** using advanced predictive AI.  
@@ -43,18 +75,6 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 - Automates recurring events intelligently
 
 </details>
-
----
-
-## 🧭 Documentation Directory
-
-| Module | Purpose | Key Content |
-| :--- | :--- | :--- |
-| **[[Description]]** | Project Scope | AI ethics, household impact, system innovations |
-| **[[Installation]]** | Deployment | Setup steps, admin accounts, sync guides |
-| **[[Usage]]** | User Guide | Feature walkthrough, AI calibration, predictive alerts |
-| **[[Contributing]]** | Dev Portal | Branching, PR workflow, coding standards |
-| **[[Credits]]** | Metadata | Tools, frameworks, acknowledgments, team |
 
 ---
 
