@@ -48,7 +48,7 @@ This project represents the culmination of research, design, and technical devel
 
 ---
 
-## 🏆 Special Acknowledgments
+## 🎖️ Special Acknowledgments
 
 * **Open Source Community** – Providing libraries and inspiration for real-time sync logic  
 * **Beta Testers** – Contributing initial datasets for predictive AI calibration  
