@@ -2,7 +2,6 @@
 
 **FamSync AI** converts everyday family management into a **predictive digital assistant**.
 
----
 
 1. **Events:** Integrate school meetings or appointments into the master calendar.
 2. **Tasks:** Create chore lists and assign them to specific family members.
