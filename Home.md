@@ -65,5 +65,5 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 ---
 <p align="center">
   <b>FamSync AI Documentation Hub</b> <br>
-  Developed by- Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
+  Developed by Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
 </p>
