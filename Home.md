@@ -56,5 +56,5 @@ This Wiki is a living document. When reviewing or adding content, please adhere 
 ---
 <p align="center">
   <b>FamSync AI Documentation Hub</b> <br>
-  &copy; 2026 Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
+  Developed by- Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
 </p>
