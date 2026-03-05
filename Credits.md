@@ -10,7 +10,7 @@ This project represents the culmination of research, design, and technical devel
 
 | Role                  | Contributor          | Affiliation / Designation                        |
 |-----------------------------|--------------|------------------------------------------------|
-| **Primary Architect & AI Specialist** | Sheikh Naim | Entry-Level Mobile Web Developer / triOS College Student (Class of 2026) |
+| **Primary Architect** | Sheikh Naim | Entry-Level Mobile Web Developer / triOS College Student (Class of 2026) |
 | **Faculty Mentor**          | Prof. Michael Lewis | triOS College — AI & Mobile Development Mentor |
 | **Dean / Academic Guide**   | Jason Eckart | triOS College — Academic Guidance & Curriculum |
 
