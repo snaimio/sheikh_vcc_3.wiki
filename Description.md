@@ -5,10 +5,10 @@ Developed as part of the **Mobile Web Developer Using AI** program at **triOS Co
 
 ---
 
-## 🛰️ The Problem: Household Chaos
+## 🖲️ The Problem: Household Chaos
 Modern families face a constant barrage of logistical hurdles:
 - **Fragmented Data:** Multiple calendars (school, extracurricular, personal).
-- **Manual Labor:** Endless chores, shopping, and meal planning lists.
+- **Manual Labour:** Endless chores, shopping, and meal planning lists.
 - **Decision Fatigue:** Stress from overlapping commitments and poor visibility.
 
 > Traditional planners are **static**. They require manual entries, cannot predict conflicts, and fail to optimize routines.
