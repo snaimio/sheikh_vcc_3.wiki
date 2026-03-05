@@ -34,7 +34,7 @@
 ---
 
 ### 📜 Licensing
-Usage of this software is subject to the terms found in our **[License File](https://github.com/snaimio/naim_vcc_3/blob/main/LICENSE)**.
+Usage of this software is subject to the terms found in our **[License File](LICENSE)**.
 
 ---
 <p align="center">
