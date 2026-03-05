@@ -16,19 +16,23 @@ FamSync AI transforms traditional family planners into a **proactive, intelligen
 **FamSync AI** is a digital assistant that **orchestrates daily household life** using advanced predictive AI.  
 It reduces cognitive load, prevents scheduling conflicts, and **enhances family productivity**.  
 
+
+
 ### 🧠 Core Architecture Pillars
 | Pillar | Description | Badge |
-|--------|------------|-------|
-| Predictive Neural Engine | Learns routines and predicts optimal schedules | ![badge](https://img.shields.io/badge/AI-Advanced-blue) |
-| Real-Time Synchronization | Updates data across all devices instantly | ![badge](https://img.shields.io/badge/Cloud-Sync-28a745) |
-| Human-Centric UX | Mobile-first design based on Apple HIG | ![badge](https://img.shields.io/badge/UX-Mobile-Friendly-purple) |
+| :--- | :--- | :--- |
+| **Predictive Neural Engine** | Learns routines and predicts optimal schedules | ![AI](https://img.shields.io/badge/AI-Advanced-0078D4) |
+| **Real-Time Synchronization** | Updates data across all devices instantly | ![Cloud](https://img.shields.io/badge/Cloud-Sync-28a745) |
+| **Human-Centric UX** | Mobile-first design based on Apple HIG | ![UX](https://img.shields.io/badge/UX-Mobile--Friendly-7B1FA2) |
 
 <details>
-<summary>🔍 Advanced AI Logic</summary>
+<summary>🔍 <b>Advanced AI Logic</b></summary>
+
 - Uses hybrid neural networks + heuristic algorithms  
 - Predicts task completion likelihood and schedules dynamically  
 - Learns individual family member habits for personalized suggestions  
 - Automates recurring events intelligently
+
 </details>
 
 ---
@@ -36,7 +40,7 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 ## 🧭 Documentation Directory
 
 | Module | Purpose | Key Content |
-|--------|---------|-------------|
+| :--- | :--- | :--- |
 | **[[Description]]** | Project Scope | AI ethics, household impact, system innovations |
 | **[[Installation]]** | Deployment | Setup steps, admin accounts, sync guides |
 | **[[Usage]]** | User Guide | Feature walkthrough, AI calibration, predictive alerts |
@@ -47,10 +51,10 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 
 ## 🗺️ Development Roadmap (March 2026)
 | Component | Status | Notes |
-|-----------|-------|------|
-| 🧠 AI Engine Core | `████████░░ 80%` | Optimizing neural prediction models |
-| 📱 Mobile UI/UX | `██████░░░░ 60%` | Figma → React Native conversion |
-| 🌐 Edge Integration | `██░░░░░░░░ 20%` | Smart Home/IoT API research |
+| :--- | :--- | :--- |
+| **🧠 AI Engine Core** | `████████░░ 80%` | Optimizing neural prediction models |
+| **📱 Mobile UI/UX** | `██████░░░░ 60%` | Transitioning Figma prototypes to code |
+| **🌐 Edge Integration** | `██░░░░░░░░ 20%` | Smart Home/IoT API research |
 
 **Future Objectives:**
 - 🎙️ Voice Command Integration  
@@ -60,6 +64,6 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 
 ---
 <p align="center">
-  <b>FamSync AI Wiki | 2026</b> <br>
-  Developed by Sheikh Naim | triOS College | Mobile Web Developer Using AI Student
+  <b>FamSync AI Documentation Hub</b> <br>
+  Developed by- Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
 </p>
