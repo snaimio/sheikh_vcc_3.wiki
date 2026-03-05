@@ -87,7 +87,7 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 | **📱 Mobile UI/UX** | `██████░░░░ 60%` | Transitioning Figma prototypes to code |
 | **🌐 Edge Integration** | `██░░░░░░░░ 20%` | Smart Home/IoT API research |
 
-**Future Objectives:**
+## **Future Objectives:**
 - 🎙️ Voice Command Integration  
 - 🥗 AI Meal Planning Assistant  
 - 🏠 Smart Home Ecosystem Sync  
