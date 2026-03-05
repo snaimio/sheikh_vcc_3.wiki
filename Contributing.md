@@ -10,13 +10,14 @@ We value **community innovation**! Contributions are essential in making **FamSy
 
 To maintain the integrity of our **Predictive Intelligence** engine, we follow a structured contribution pipeline. Please ensure your local environment is ready before pushing changes.
 
-### 1️⃣ Fork the Repository 🍴
-Create a personal copy of the project on your GitHub account. This serves as your sandbox for experimental AI features.
+# 🤝 Community Innovation
 
-### 2️⃣ Feature Branching 🌿
-Always work in a new branch to keep the `main` codebase stable:
-```bash
-git checkout -b feature/NewCapability
+We value community contributions! To help improve FamSync AI:
+
+1. **Fork** the repository.
+2. **Branch:** Create a feature branch (`git checkout -b feature/NewCapability`).
+3. **Develop:** Implement your code improvements or logic fixes.
+4. **Merge:** Submit a Pull Request for review.
 
 ---
 <p align="center">
