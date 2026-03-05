@@ -1,0 +1,1 @@
+[📄 License](https://github.com/snaimio/sheikh_vcc_3/blob/main/LICENSE)
