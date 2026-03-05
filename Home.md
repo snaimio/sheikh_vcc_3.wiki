@@ -61,7 +61,7 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 
 
 
-### 🧠 Core Architecture Pillars
+## 🧠 Core Architecture Pillars
 | Pillar | Description | Badge |
 | :--- | :--- | :--- |
 | **Predictive Neural Engine** | Learns routines and predicts optimal schedules | ![AI](https://img.shields.io/badge/AI-Advanced-0078D4) |
