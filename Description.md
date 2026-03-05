@@ -30,6 +30,6 @@ This project demonstrates proficiency in several core development areas:
 
 ---
 <p align="center">
-  <b>FamSync AI Documentation</b> <br>
-Sheikh Naim | triOS College | Mobile Web Developer Using AI Student
+  <b>FamSync AI Documentation Hub</b> <br>
+  Developed by- Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
 </p>
