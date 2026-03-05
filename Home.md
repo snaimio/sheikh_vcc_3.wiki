@@ -63,7 +63,7 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 ## 🗺️ Development Roadmap (March 2026)
 | Component | Status | Notes |
 | :--- | :--- | :--- |
-| **🧠 AI Engine Core** | `████████░░ 80%` | Optimizing neural prediction models |
+| **🛟 AI Engine Core** | `████████░░ 80%` | Optimizing neural prediction models |
 | **📱 Mobile UI/UX** | `██████░░░░ 60%` | Transitioning Figma prototypes to code |
 | **🌐 Edge Integration** | `██░░░░░░░░ 20%` | Smart Home/IoT API research |
 
