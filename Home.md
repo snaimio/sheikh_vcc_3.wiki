@@ -4,66 +4,62 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=FamSync+AI;INTELLIGENT+HOUSEHOLD+ORGANIZER;POWERED+BY+MACHINE+LEARNING" alt="Typing SVG" />
 </p>
 
-Welcome to the official technical Wiki for **FamSync AI**, a next-generation household coordination system.
+Welcome to the official **FamSync AI Wiki**, your central hub for **all documentation, guides, and technical resources**.  
+FamSync AI transforms traditional family planners into a **proactive, intelligent household ecosystem**.
 
-> **Mission Statement:** "Technology should support families, not complicate their lives."
+> 💡 **Mission:** "Technology should support families, not complicate their lives."
 
 ---
 
 ## 🌌 Project Vision & Intelligence
-**FamSync AI** is a smart digital assistant designed to organize schedules, tasks, and daily routines through predictive intelligence.  
-It leverages **machine learning** to synchronize household life, resolving multi-user conflicts automatically.
+
+**FamSync AI** is a digital assistant that **orchestrates daily household life** using advanced predictive AI.  
+It reduces cognitive load, prevents scheduling conflicts, and **enhances family productivity**.  
 
 ### 🧠 Core Architecture Pillars
-- 🟣 **Predictive Neural Engine:** Learns family routines and suggests optimal scheduling.
-- 🔵 **Real-Time Synchronization:** Ultra-low latency cloud updates across devices.
-- 🟢 **Human-Centric UX:** Mobile-first design following Apple’s Human Interface Guidelines.
+| Pillar | Description | Badge |
+|--------|------------|-------|
+| Predictive Neural Engine | Learns routines and predicts optimal schedules | ![badge](https://img.shields.io/badge/AI-Advanced-blue) |
+| Real-Time Synchronization | Updates data across all devices instantly | ![badge](https://img.shields.io/badge/Cloud-Sync-28a745) |
+| Human-Centric UX | Mobile-first design based on Apple HIG | ![badge](https://img.shields.io/badge/UX-Mobile-Friendly-purple) |
 
 <details>
-<summary>📊 Learn More About AI Logic</summary>
-
-FamSync AI uses a hybrid neural network with heuristic rules to predict and optimize household tasks.  
-It continuously adapts to family behavior, event patterns, and task completion trends for smarter recommendations.
-
+<summary>🔍 Advanced AI Logic</summary>
+- Uses hybrid neural networks + heuristic algorithms  
+- Predicts task completion likelihood and schedules dynamically  
+- Learns individual family member habits for personalized suggestions  
+- Automates recurring events intelligently
 </details>
 
 ---
 
 ## 🧭 Documentation Directory
-Use the table below to navigate:
 
 | Module | Purpose | Key Content |
 |--------|---------|-------------|
-| **[[Description]]** | Project Scope | Vision, AI ethics, household impact |
-| **[[Installation]]** | Deployment | Setup, master account, and network sync |
-| **[[Usage]]** | User Guide | Features, predictive alerts, AI calibration |
-| **[[Contributing]]** | Dev Portal | Branching, PR workflow, contribution guidelines |
-| **[[Credits]]** | Metadata | Tools, technologies, acknowledgments |
+| **[[Description]]** | Project Scope | AI ethics, household impact, system innovations |
+| **[[Installation]]** | Deployment | Setup steps, admin accounts, sync guides |
+| **[[Usage]]** | User Guide | Feature walkthrough, AI calibration, predictive alerts |
+| **[[Contributing]]** | Dev Portal | Branching, PR workflow, coding standards |
+| **[[Credits]]** | Metadata | Tools, frameworks, acknowledgments, team |
 
 ---
 
 ## 🗺️ Development Roadmap (March 2026)
-| Component | Status |
-|-----------|-------|
-| 🧠 AI Engine Core | `████████░░ 80%` 🔄 Finalizing heuristics |
-| 📱 Mobile UI/UX | `██████░░░░ 60%` 🔄 Prototype → functional UI |
-| 🌐 Edge Integration | `██░░░░░░░░ 20%` 🔬 Smart Home API research |
+| Component | Status | Notes |
+|-----------|-------|------|
+| 🧠 AI Engine Core | `████████░░ 80%` | Optimizing neural prediction models |
+| 📱 Mobile UI/UX | `██████░░░░ 60%` | Figma → React Native conversion |
+| 🌐 Edge Integration | `██░░░░░░░░ 20%` | Smart Home/IoT API research |
 
-Planned Future Objectives:
+**Future Objectives:**
 - 🎙️ Voice Command Integration  
 - 🥗 AI Meal Planning Assistant  
 - 🏠 Smart Home Ecosystem Sync  
 - 📚 Automated Academic Calendar Import
 
 ---
-
-## 🛠️ Management & Standards
-- ✅ **Accuracy:** Use precise Machine Learning and Mobile Dev terminology  
-- 🎨 **Visual Consistency:** Keep Slate & Electric Blue aesthetics  
-- ⚖️ **Compliance:** Follow MIT License rules
-
----
 <p align="center">
-  <b>FamSync AI Documentation Hub</b> <br>
-  Developed by Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
+  <b>FamSync AI Wiki | 2026</b> <br>
+  Developed by Sheikh Naim | triOS College | Mobile Web Developer Using AI Student
 </p>
