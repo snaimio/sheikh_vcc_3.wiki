@@ -12,7 +12,7 @@ To maintain the integrity of our **Predictive Intelligence** engine, we follow a
 
 ---
 
-# 🤖 Community Innovation
+# 📡 Community Innovation
 
 We value community contributions! To help improve FamSync AI:
 
