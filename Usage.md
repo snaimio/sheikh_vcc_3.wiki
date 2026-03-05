@@ -1,4 +1,4 @@
-# 🤖 How to Use FamSync AI & Operating Instructions
+# ⚗️ How to Use FamSync AI & Operating Instructions
 
 **FamSync AI** converts everyday family management into a **predictive digital assistant**.
 
