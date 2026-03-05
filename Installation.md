@@ -20,5 +20,4 @@ Follow these technical steps to deploy the **FamSync AI** environment for your h
 <p align="center">
   <b>FamSync AI Documentation Hub</b> <br>
   Developed by- Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
-  &copy; 2026 FamSync AI | Sheikh Naim | triOS College
 </p>
