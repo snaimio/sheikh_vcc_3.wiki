@@ -11,12 +11,10 @@
 3. **Alerts:** Activate priority reminders for time-sensitive activities.
 4. **Monitor:** Track daily progress and responsibilities via the primary dashboard.
 
-### 📜 Licensing
-Usage of this software is subject to the terms found in our **[License File](https://github.com/snaimio/naim_vcc_3/blob/main/LICENSE)**.
-
 ---
 
 ### 🛰️ Daily Operations
+
 | Feature | Description | Status |
 |---------|-------------|--------|
 | 📅 Event Management | Sync school, medical, extracurricular calendars | ✅ Live |
@@ -26,25 +24,31 @@ Usage of this software is subject to the terms found in our **[License File](htt
 | 👨‍👩‍👧‍👦 Smart Collaboration | Multi-user interaction with AI suggestions | ✅ Live |
 
 <details>
+
 <summary>💡 Pro Tips</summary>
+
 - Use recurring task templates for routine chores  
 - Enable AI learning for better schedule predictions  
 - Monitor alerts and adjust for individual preferences  
 - Connect smart devices to expand automation
+
 </details>
 
 ---
 
 ### 🎨 Visual Guide
+
 <details>
+
 <summary>📸 Placeholder GIFs / Screenshots</summary>
+
 ![Placeholder GIF](https://via.placeholder.com/600x300.png?text=Dynamic+Task+GIF)
 ![Placeholder Screenshot](https://via.placeholder.com/600x300.png?text=Smart+Calendar+Screenshot)
+
 </details>
 
-### ⚖️ License & Legal
-Open-source project under **MIT License**  
-👉 [View Official License File](https://github.com/snaimio/sheikh_vcc_3/blob/main/LICENSE)
+### 📜 Licensing
+Usage of this software is subject to the terms found in our **[License File](https://github.com/snaimio/naim_vcc_3/blob/main/LICENSE)**.
 
 ---
 <p align="center">
