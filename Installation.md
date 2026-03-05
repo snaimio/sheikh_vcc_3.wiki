@@ -12,8 +12,3 @@ Follow these steps to deploy the FamSync AI environment:
    Link existing Google or Apple calendars to allow the AI engine to analyze current schedules.
 5. **System Calibration:**
    Configure notification thresholds and predictive reminder preferences.
-
----
-<p align="center">
-  &copy; 2026 FamSync AI | Sheikh Naim | triOS College
-</p>
