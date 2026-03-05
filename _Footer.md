@@ -1,1 +1,1 @@
-© 2026 FamSync AI. All Rights Reserved.
+© 2026 FamSync AI, All Rights Reserved.
