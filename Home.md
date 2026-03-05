@@ -45,7 +45,7 @@ This section provides a high-level overview of the technologies and patterns use
 | **Design** | Figma Prototyping | The user experience and visual design were meticulously planned and tested. |
 | **Workflow** | Agile/Scrum | Tasks are managed in iterative sprints using GitHub Project Boards. |
 
-### ⚡️ An AI-Accelerated Workflow
+## ⚡️ An AI-Accelerated Workflow
 
 This project is unique in its deliberate integration of AI tools at every stage. In alignment with our curriculum at triOS, AI assistants were used to:
 1.  **Optimize Code:** Refactoring logic for better performance and readability.
