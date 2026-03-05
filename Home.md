@@ -72,6 +72,19 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 - 📚 Automated Academic Calendar Import
 
 ---
+
+## 📸 A Look at the Application
+
+*Here is a preview of the main dashboard, showcasing the core task list view on a mobile device:*
+
+![TODO Web Application Mockup on a Mobile Phone](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHhsd204dGg1OWZ1OGxkZTYzdWI1YW5iaXZvYXJwczZ5YTN6ajhuYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/AOSwwqVjNZlDO/giphy.gif)
+
+---
+
+*This Wiki is your comprehensive guide to the project. Explore the sidebar to find detailed technical specifications, installation steps, and usage guides.*
+
+---
+
 <p align="center">
   <b>FamSync AI Documentation Hub</b> <br>
   Developed by Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
