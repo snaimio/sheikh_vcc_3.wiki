@@ -8,8 +8,3 @@ By integrating **predictive AI scheduling** and real-time cloud synchronization,
 > “Technology should support families, not complicate their lives.”
 
 Our mission is to help families focus on what matters most: **spending quality time together** by automating the friction of logistics.
-
----
-<p align="center">
-  &copy; 2026 FamSync AI | Sheikh Naim | triOS College
-</p>
