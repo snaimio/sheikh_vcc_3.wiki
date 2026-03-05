@@ -1,20 +1,41 @@
 # 📖 System Usage & Operating Instructions
 
-**FamSync AI** transitions from a passive planning tool to an active digital architect by learning from your daily interactions.
+**FamSync AI** converts everyday family management into a **predictive digital assistant**.
 
 ---
 
-### 🛰️ Everyday Operations
-* **Event Management:** Integrate school meetings, medical appointments, or extracurriculars into the master calendar.
-* **Dynamic Tasking:** Create chore lists and assign them to specific members; the AI will suggest the best time based on member habits.
-* **Predictive Alerts:** Enable the AI engine to send priority reminders for time-sensitive activities before they become conflicts.
+### 🛰️ Daily Operations
+| Feature | Description | Status |
+|---------|-------------|--------|
+| 📅 Event Management | Sync school, medical, extracurricular calendars | ✅ Live |
+| ✅ Dynamic Tasking | Assign chores; AI schedules optimally | 🔄 Beta |
+| 🔔 Predictive Alerts | Priority reminders before conflicts occur | 🔄 Beta |
+| 🛒 Live Pantry | Shared shopping lists & inventory tracking | 🚀 Early Access |
+| 👨‍👩‍👧‍👦 Smart Collaboration | Multi-user interaction with AI suggestions | ✅ Live |
 
-### ⚖️ Licensing & Legal
-This project is an open-source initiative developed at triOS College. Distributed under the **MIT License**, you may view the full legal documentation here:  
-👉 **[View Official License File](https://github.com/snaimio/sheikh_vcc_3/blob/main/LICENSE)**
+<details>
+<summary>💡 Pro Tips</summary>
+- Use recurring task templates for routine chores  
+- Enable AI learning for better schedule predictions  
+- Monitor alerts and adjust for individual preferences  
+- Connect smart devices to expand automation
+</details>
+
+---
+
+### 🎨 Visual Guide
+<details>
+<summary>📸 Placeholder GIFs / Screenshots</summary>
+![Placeholder GIF](https://via.placeholder.com/600x300.png?text=Dynamic+Task+GIF)
+![Placeholder Screenshot](https://via.placeholder.com/600x300.png?text=Smart+Calendar+Screenshot)
+</details>
+
+### ⚖️ License & Legal
+Open-source project under **MIT License**  
+👉 [View Official License File](https://github.com/snaimio/sheikh_vcc_3/blob/main/LICENSE)
 
 ---
 <p align="center">
-  <b>FamSync AI Documentation Hub</b> <br>
-  Developed by- Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
+  <b>FamSync AI Wiki | Usage</b> <br>
+  Developed by Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
 </p>
