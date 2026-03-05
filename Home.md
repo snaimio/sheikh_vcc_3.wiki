@@ -1,9 +1,3 @@
-# 🛰️ Welcome to the FamSync AI Wiki
-
-Welcome to the official documentation for **FamSync AI**, a next-generation digital architect designed to synchronize family life through predictive intelligence.
-
-
-
 # 🛰️ FamSync AI | Central Documentation Hub
 
 Welcome to the official technical Wiki for **FamSync AI**. This project represents a next-generation approach to household coordination, transitioning from passive scheduling to active life orchestration.
