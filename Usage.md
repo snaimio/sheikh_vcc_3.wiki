@@ -4,7 +4,7 @@
 
 ---
 
-# 📖 How to Use FamSync AI
+# 🤖 How to Use FamSync AI
 
 1. **Events:** Integrate school meetings or appointments into the master calendar.
 2. **Tasks:** Create chore lists and assign them to specific family members.
@@ -13,9 +13,6 @@
 
 ### 📜 Licensing
 Usage of this software is subject to the terms found in our **[License File](https://github.com/snaimio/naim_vcc_3/blob/main/LICENSE)**.
-
----
-&copy; 2026 Sheikh Naim | Built with Lucy AI
 
 ---
 
