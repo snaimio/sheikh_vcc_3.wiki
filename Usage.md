@@ -36,17 +36,6 @@
 
 ---
 
-### 🎨 Visual Guide
-
-<details>
-
-<summary>📸 Placeholder GIFs / Screenshots</summary>
-
-![Placeholder GIF](https://via.placeholder.com/600x300.png?text=Dynamic+Task+GIF)
-![Placeholder Screenshot](https://via.placeholder.com/600x300.png?text=Smart+Calendar+Screenshot)
-
-</details>
-
 ### 📜 Licensing
 Usage of this software is subject to the terms found in our **[License File](https://github.com/snaimio/naim_vcc_3/blob/main/LICENSE)**.
 
