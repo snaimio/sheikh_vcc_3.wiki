@@ -22,11 +22,11 @@ A smart **digital assistant** designed to help families organize schedules, task
 
 ## ✨ Core Features
 
-This TODO application is built with a focus on core web fundamentals and advanced modern features:
+This FamSync AI application is built with a focus on core web fundamentals and advanced modern features:
 
 * **Responsive, Mobile-First Design:** Optimized to provide a seamless user experience from smartphones and tablets to desktop monitors.
 * **Intuitive UI:** Minimalist and accessible interface that reduces cognitive load, allowing users to focus on their priorities.
-* **Full CRUD Functionality:** Easily Create, Read, Update, and Delete tasks and task categories.
+* **Full CRUD Functionality:** Easily create, read, Update, and delete tasks and task categories.
 * **Real-time Interaction:** Fast, client-side updates that make task management feel fluid and responsive.
 * **Performance Tracking:** Integrated visual indicators to monitor completed tasks vs. pending goals.
 * **Intersection Observer Animations:** High-performance scroll-triggered animations to enhance visual engagement during interaction.
