@@ -10,6 +10,8 @@ We value **community innovation**! Contributions are essential in making **FamSy
 
 To maintain the integrity of our **Predictive Intelligence** engine, we follow a structured contribution pipeline. Please ensure your local environment is ready before pushing changes.
 
+---
+
 # 🤖 Community Innovation
 
 We value community contributions! To help improve FamSync AI:
