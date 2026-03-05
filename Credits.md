@@ -1,13 +1,21 @@
-# 👨‍💻 Project Credits
+# 👨‍💻 Project Credits & Acknowledgments
 
-### Lead Developer
-**Sheikh Naim**
-*Mobile Web Developer Using AI Student*
-**triOS College**
+This project represents the culmination of research and development within the **Mobile Web Developer Using AI** program at **triOS College**.
 
-### Technical Acknowledgments
-* **Predictive Engine:** Inspired by modern heuristic scheduling models.
-* **Interface Design:** Developed using high-fidelity prototyping principles.
-* **Documentation:** Built with the assistance of Lucy AI.
+---
 
-Special thanks to the **triOS College** faculty for their guidance throughout the Mobile Web Developer program.
+### 🏆 Lead Developer
+* **Sheikh Naim:** Primary Architect and AI Implementation Specialist.
+
+### 🏛️ Institution
+* **triOS College:** Providing the academic framework and guidance for AI-integrated mobile development.
+
+### 🛠️ Tools & Technologies
+* **Lucy AI:** Assisted in the generation of detailed technical documentation.
+* **Predictive Models:** Heuristic logic inspired by modern household synchronization needs.
+
+---
+<p align="center">
+  <b>FamSync AI Documentation Hub</b> <br>
+  Developed by- Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
+</p>
