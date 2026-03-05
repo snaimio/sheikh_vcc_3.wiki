@@ -53,7 +53,7 @@ This project represents the culmination of research, design, and technical devel
 * **Open Source Community** – Providing libraries and inspiration for real-time sync logic  
 * **Beta Testers** – Contributing initial datasets for predictive AI calibration  
 * **triOS Peers** – Fostering collaboration and innovation in the AI development environment  
-* **Faculty Mentors** – Professor Michael Lewis & Jason Eckart for guidance and curriculum support  
+* **Faculty Mentors** – Professor Michael Lewis & Jason Eckert for guidance and curriculum support  
 
 ---
 
