@@ -16,7 +16,7 @@
 Welcome to the official **FamSync AI Wiki**, your central hub for **all documentation, guides, and technical resources**.  
 FamSync AI transforms traditional family planners into a **proactive, intelligent household ecosystem. 
 
-A smart digital assistant designed to help families organize schedules, tasks, and daily routines through predictive intelligence.**.
+A smart **digital assistant** designed to help families organize schedules, tasks, and daily routines through predictive intelligence.**.
 
 > 💡 **Mission:** "Technology should support families, not complicate their lives."
 
