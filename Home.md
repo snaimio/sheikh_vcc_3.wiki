@@ -3,10 +3,7 @@
 <h1 align="center">🤖 FamSync AI</h1>
 
 <p align="center">
-  <strong>Transforming traditional family planners into a proactive, intelligent household ecosystem.</strong>
-</p>
-<p align="center">
-  Welcome to the <strong>FamSync AI Wiki</strong>, your central hub for all documentation and technical resources.
+  Transforming traditional family planners into a proactive, intelligent household ecosystem. <strong>Welcome</strong> to the <strong>FamSync AI Wiki</strong>, your central hub for all documentation and technical resources.
 </p>
 
 <p align="center">
