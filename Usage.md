@@ -40,12 +40,12 @@ Usage of this software is subject to the terms found in our **[License File](htt
 
 ## Developed by
 
-<p align="left">
+<p align="center">
   <b>FamSync AI Documentation Hub</b> <br>
   <b>Sheikh Naim</b> | triOS College | Mobile Web Developer Using AI Student <br>
 </p>
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/snaimio">
     <img src="https://img.shields.io/badge/GITHUB-PROFILE-36BCF7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
   </a>
