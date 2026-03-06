@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Intelligence-Neural_Network-36BCF7?style=flat-square&logo=openai&logoColor=white" alt="Intelligence" />
-  <img src="https://img.shields.io/badge/Platform-Mobile_Web-28a745?style=flat-square&logo=apple&logoColor=white" alt="Platform" />
-  <img src="https://img.shields.io/badge/Sync-Realtime-ff8c00?style=flat-square&logo=icloud&logoColor=white" alt="Sync" />
-  <img src="https://img.shields.io/badge/License-MIT-blueviolet?style=flat-square" alt="License" />
+  <img src="https://img.shields.io/badge/INTELLIGENCE-NEURAL-0078D4?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/PLATFORM-MOBILE%20WEB-28a745?style=for-the-badge&logo=apple&logoColor=white" />
+  <img src="https://img.shields.io/badge/DATABASE-REALTIME%20SYNC-ff8c00?style=for-the-badge&logo=icloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/LICENSE-MIT-purple?style=for-the-badge" />
 </p>
 
 ---
