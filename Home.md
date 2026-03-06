@@ -98,7 +98,9 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 *Here is a preview of the main dashboard, showcasing the core task list view on a mobile device:*
 
 <p align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGNwZ2FjdnEwOGJmcXR4b2hodTk4YXpudXdrb3MydTNzNGFiaXp4OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SXeLLYDnhTG0nPj57b/giphy.gif" alt="FamSync AI Interaction Demo" width="600" style="border-radius: 15px; border: 1px solid #e1e4e8; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWZ1aWswMXgwenZhMWpsMnFhYTFvdml3aTNhZHVycG1jbDNiZWRqNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT9IgHb75OMPtN8u6A/giphy.gif" alt="Predictive Intelligence Visualization" width="600" style="border-radius: 10px; border: 1px solid #36BCF7;">
+  <br>
+  <i>Visualizing the neural connections of FamSync AI as it organizes schedules and anticipates household needs.</i>
   <br>
   <i>Showcase of the intuitive, predictive dashboard designed for busy families.</i>
 </p>
