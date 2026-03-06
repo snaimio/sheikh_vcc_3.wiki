@@ -4,7 +4,9 @@
 
 <h1 align="center">🤖 FamSync AI</h1>
 
-A smart **digital assistant** designed to help families organize schedules, tasks, and daily routines through predictive intelligence.
+<p align="center">
+  <strong>A smart digital assistant designed to help families organize schedules, tasks, and daily routines through predictive intelligence.</strong>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/INTELLIGENCE-NEURAL-0078D4?style=for-the-badge&logo=openai&logoColor=white" />
