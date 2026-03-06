@@ -108,7 +108,7 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 ## Developed by
 
 <p align="left">
-  <b>FamSync AI Documentation Hub</b> <br>
+  FamSync AI Documentation Hub <br>
   <b>Sheikh Naim</b> | triOS College | Mobile Web Developer Using AI Student <br>
 </p>
 
