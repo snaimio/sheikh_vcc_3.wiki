@@ -1,20 +1,3 @@
----
-
-<h1 align="center">🤖 FamSync AI</h1>
-
-<p align="center">
-  Transforming traditional family planners into a proactive, intelligent household ecosystem. <strong>Welcome</strong> to the <strong>FamSync AI Wiki</strong>, your central hub for all documentation and technical resources.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/INTELLIGENCE-NEURAL-0078D4?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/PLATFORM-MOBILE%20WEB-28a745?style=for-the-badge&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/DATABASE-REALTIME%20SYNC-ff8c00?style=for-the-badge&logo=icloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/LICENSE-MIT-purple?style=for-the-badge" />
-</p>
-
----
-
 # 🤝 FamSync AI | Community Innovation & Contribution 🌟
 
 We value **community innovation**! Contributions are essential in making **FamSync AI** stronger, more efficient, and more useful for families worldwide. By contributing, you are helping bridge the gap between AI logic and everyday household synchronization.
