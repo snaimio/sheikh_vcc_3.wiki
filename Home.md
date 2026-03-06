@@ -13,8 +13,6 @@
   <img src="https://img.shields.io/badge/LICENSE-MIT-purple?style=for-the-badge" />
 </p>
 
----
-
 <p align="center">
 Welcome to the official <strong>FamSync AI Wiki</strong>, your central hub for all documentation, guides, and technical resources.  
 <strong>FamSync AI</strong> transforms traditional family planners into a proactive, intelligent household ecosystem. 
