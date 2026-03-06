@@ -1,6 +1,6 @@
 ---
 
-<h1 align="left">🤖 FamSync AI</h1>
+<h1 align="center">🤖 FamSync AI</h1>
 
 <p align="left">
   A smart digital assistant designed to help families organize schedules, tasks, and daily routines through predictive intelligence. Welcome to the official <strong>FamSync AI Wiki</strong>, your central hub for all documentation, guides, and technical resources.  
