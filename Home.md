@@ -20,9 +20,7 @@ Welcome to the official **FamSync AI Wiki**, your central hub for all documentat
 **FamSync AI** transforms traditional family planners into a proactive, intelligent household ecosystem. 
 </p>
 
-</p align="center">
 < 💡 **Mission:** "Technology should support families, not complicate their lives."
-</p>
 
 ---
 
