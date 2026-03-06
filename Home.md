@@ -105,7 +105,7 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 
 ---
 
-## Author
+## Developed by
 
 <p align="left">
   <b>FamSync AI Documentation Hub</b> <br>
@@ -118,15 +118,3 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
   </a>
 </p>
 
----
-
-<p align="center">
-  <b>Developed with ❤️ by Sheikh Naim</b><br>
-  <i>Mobile Web Developer Using AI Student | triOS College</i>
-</p>
-
-<p align="center">
-  <a href="https://github.com/snaimio">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-</p>
