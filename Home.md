@@ -4,7 +4,7 @@
 
 <h1 align="center">🤖 FamSync AI</h1>
 
-<p align="center">
+<p align="left">
   <strong>A smart digital assistant designed to help families organize schedules, tasks, and daily routines through predictive intelligence.</strong>
 </p>
 
