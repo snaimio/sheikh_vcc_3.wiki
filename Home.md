@@ -13,6 +13,14 @@
   <img src="https://img.shields.io/badge/License-MIT-blueviolet?style=flat-square" alt="License" />
 </p>
 
+---
+
+<p align="center">
+  Welcome to the <strong>FamSync AI Wiki</strong>, your central hub for all documentation and technical resources.
+</p>
+
+---
+
 ## ✨ The Mission
 > "Technology should support families, not complicate their lives."
 > 
@@ -26,12 +34,6 @@
 * **🎨 Intuitive Minimalism** – Accessible interfaces designed specifically to reduce cognitive load.
 * **⚡ Real-Time Interaction** – Fast, client-side updates that make task management feel fluid.
 * **📈 Performance Tracking** – Integrated visual indicators to monitor completed tasks versus pending goals.
-
----
-
-<p align="center">
-  Welcome to the <strong>FamSync AI Wiki</strong>, your central hub for all documentation and technical resources.
-</p>
 
 ---
 
