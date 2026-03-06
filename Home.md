@@ -5,18 +5,15 @@
 <p align="center">
   <strong>Transforming traditional family planners into a proactive, intelligent household ecosystem.</strong>
 </p>
+<p align="center">
+  Welcome to the <strong>FamSync AI Wiki</strong>, your central hub for all documentation and technical resources.
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/INTELLIGENCE-NEURAL-0078D4?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/PLATFORM-MOBILE%20WEB-28a745?style=for-the-badge&logo=apple&logoColor=white" />
   <img src="https://img.shields.io/badge/DATABASE-REALTIME%20SYNC-ff8c00?style=for-the-badge&logo=icloud&logoColor=white" />
   <img src="https://img.shields.io/badge/LICENSE-MIT-purple?style=for-the-badge" />
-</p>
-
----
-
-<p align="center">
-  Welcome to the <strong>FamSync AI Wiki</strong>, your central hub for all documentation and technical resources.
 </p>
 
 ---
