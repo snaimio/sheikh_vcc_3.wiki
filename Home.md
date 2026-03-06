@@ -4,7 +4,7 @@
 
 <h1 align="center">🤖 FamSync AI</h1>
 
-<p align="left">
+<p align="center">
   <strong>A smart digital assistant designed to help families organize schedules, tasks, and daily routines through predictive intelligence.</strong>
 </p>
 
@@ -15,12 +15,14 @@
   <img src="https://img.shields.io/badge/LICENSE-MIT-purple?style=for-the-badge" />
 </p>
 
-<p align="left">
+<p align="center">
 Welcome to the official **FamSync AI Wiki**, your central hub for all documentation, guides, and technical resources.  
 **FamSync AI** transforms traditional family planners into a proactive, intelligent household ecosystem. 
 </p>
 
+</p align="left">
 > 💡 **Mission:** "Technology should support families, not complicate their lives."
+</p>
 
 ---
 
