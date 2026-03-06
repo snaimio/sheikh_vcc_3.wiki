@@ -37,7 +37,16 @@
 Usage of this software is subject to the terms found in our **[License File](https://github.com/snaimio/sheikh_vcc_3/blob/main/LICENSE)**.
 
 ---
-<p align="center">
+
+## Developed by
+
+<p align="left">
   <b>FamSync AI Documentation Hub</b> <br>
-  Developed by Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
+  <b>Sheikh Naim</b> | triOS College | Mobile Web Developer Using AI Student <br>
+</p>
+
+<p align="left">
+  <a href="https://github.com/snaimio">
+    <img src="https://img.shields.io/badge/GITHUB-PROFILE-36BCF7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  </a>
 </p>
