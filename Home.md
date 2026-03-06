@@ -107,8 +107,6 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 
 ---
 
----
-
 *This Wiki is your comprehensive guide to the project. Explore the sidebar to find detailed technical specifications, installation steps, and usage guides.*
 
 ---
