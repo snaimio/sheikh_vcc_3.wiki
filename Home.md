@@ -21,7 +21,7 @@ Welcome to the official **FamSync AI Wiki**, your central hub for all documentat
 </p>
 
 </p align="center">
-> 💡 **Mission:** "Technology should support families, not complicate their lives."
+💡 **Mission:** "Technology should support families, not complicate their lives."
 </p>
 
 ---
