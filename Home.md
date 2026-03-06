@@ -97,8 +97,13 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 
 *Here is a preview of the main dashboard, showcasing the core task list view on a mobile device:*
 
-![TODO Web Application Mockup on a Mobile Phone](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHhsd204dGg1OWZ1OGxkZTYzdWI1YW5iaXZvYXJwczZ5YTN6ajhuYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/AOSwwqVjNZlDO/giphy.gif)
-<img src="https://media.giphy.com/media/TGWetFobcBVtQmEbJB/giphy.gif" alt="FamSync AI Planner Demo" width="600" style="border-radius: 12px; border: 2px solid #f0f0f0;">
+<p align="center">
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGNwZ2FjdnEwOGJmcXR4b2hodTk4YXpudXdrb3MydTNzNGFiaXp4OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SXeLLYDnhTG0nPj57b/giphy.gif" alt="FamSync AI Interaction Demo" width="600" style="border-radius: 15px; border: 1px solid #e1e4e8; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+  <br>
+  <i>Showcase of the intuitive, predictive dashboard designed for busy families.</i>
+</p>
+
+---
 
 ---
 
