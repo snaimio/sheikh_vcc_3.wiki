@@ -13,16 +13,16 @@
   <img src="https://img.shields.io/badge/License-MIT-blueviolet?style=flat-square" alt="License" />
 </p>
 
----
-
-### ✨ The Mission
+## ✨ The Mission
 > "Technology should support families, not complicate their lives."
 > 
 > I achieve this through **clean UI**, **accessible code**, and a **human-first approach** to development.
 
 ---
 
-### 🚀 Core Features
+---
+
+## 🚀 Core Features
 * **🧠 Predictive Intelligence** – A smart digital assistant designed to help families organize schedules and routines.
 * **📱 Mobile-First & Responsive** – Optimized for a seamless user experience across all devices.
 * **🎨 Intuitive Minimalism** – Accessible interfaces designed specifically to reduce cognitive load.
@@ -34,19 +34,6 @@
 <p align="center">
   Welcome to the <strong>FamSync AI Wiki</strong>, your central hub for all documentation and technical resources.
 </p>
-
----
-
-## ✨ Core Features
-
-This FamSync AI application is built with a focus on core web fundamentals and advanced modern features:
-
-* **Responsive, Mobile-First Design:** Optimized to provide a seamless user experience from smartphones and tablets to desktop monitors.
-* **Intuitive UI:** Minimalist and accessible interface that reduces cognitive load, allowing users to focus on their priorities.
-* **Full CRUD Functionality:** Easily create, read, Update, and delete tasks and task categories.
-* **Real-time Interaction:** Fast, client-side updates that make task management feel fluid and responsive.
-* **Performance Tracking:** Integrated visual indicators to monitor completed tasks vs. pending goals.
-* **Intersection Observer Animations:** High-performance scroll-triggered animations to enhance visual engagement during interaction.
 
 ---
 
