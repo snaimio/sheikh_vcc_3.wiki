@@ -1,8 +1,10 @@
-<h1 align="center">🤖 FamSync AI</h1>
-
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=FamSync+AI;INTELLIGENT+HOUSEHOLD+ORGANIZER;POWERED+BY+MACHINE+LEARNING" alt="Typing SVG" />
 </p>
+
+<h1 align="center">🤖 FamSync AI</h1>
+
+A smart **digital assistant** designed to help families organize schedules, tasks, and daily routines through predictive intelligence.
 
 <p align="center">
   <img src="https://img.shields.io/badge/INTELLIGENCE-NEURAL-0078D4?style=for-the-badge&logo=openai&logoColor=white" />
@@ -13,8 +15,6 @@
 
 Welcome to the official **FamSync AI Wiki**, your central hub for **all documentation, guides, and technical resources**.  
 FamSync AI transforms traditional family planners into a **proactive, intelligent household ecosystem. 
-
-A smart **digital assistant** designed to help families organize schedules, tasks, and daily routines through predictive intelligence.
 
 > 💡 **Mission:** "Technology should support families, not complicate their lives."
 
