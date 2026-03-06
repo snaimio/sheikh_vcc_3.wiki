@@ -58,6 +58,6 @@ This project represents the culmination of research, design, and technical devel
 ---
 
 <p align="center">
-  <b>FamSync AI Documentation Hub | Credits</b> <br>
+  <b>FamSync AI Documentation Hub </b> <br>
   Developed by Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
 </p>
