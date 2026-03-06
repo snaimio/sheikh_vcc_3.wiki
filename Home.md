@@ -3,7 +3,7 @@
 <h1 align="center">🤖 FamSync AI</h1>
 
 <p align="center">
-  Transforming traditional family planners into a proactive, intelligent household ecosystem. <strong>Welcome</strong> to the <strong>FamSync AI Wiki</strong>, your central hub for all documentation and technical resources.
+  Transforming traditional family planners into a proactive, intelligent household ecosystem. <strong>Welcome</strong> to the <strong>FamSync AI Documentation Hub</strong>, your central hub for all documentation and technical resources.
 </p>
 
 <p align="center">
@@ -114,7 +114,7 @@ It reduces cognitive load, prevents scheduling conflicts, and **enhances family 
 ## Developed by
 
 <p align="center">
-  <b>FamSync AI Documentation Hub</b> <br>
+  <b>FamSync AI</b> <br>
   <b>Sheikh Naim</b> | triOS College | Mobile Web Developer Using AI Student <br>
 </p>
 
