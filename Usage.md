@@ -15,7 +15,7 @@
 | Feature | Description | Status |
 |---------|-------------|--------|
 | 📅 Event Management | Sync school, medical, extracurricular calendars | ✅ Live |
-| ✅ Dynamic Tasking | Assign chores; AI schedules optimally | 🔄 Beta |
+| 📲 Dynamic Tasking | Assign chores; AI schedules optimally | 🔄 Beta |
 | 🔔 Predictive Alerts | Priority reminders before conflicts occur | 🔄 Beta |
 | 🛒 Live Pantry | Shared shopping lists & inventory tracking | 🚀 Early Access |
 | 👨‍👩‍👧‍👦 Smart Collaboration | Multi-user interaction with AI suggestions | ✅ Live |
