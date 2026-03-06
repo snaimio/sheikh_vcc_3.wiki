@@ -11,14 +11,14 @@
   <img src="https://img.shields.io/badge/LICENSE-MIT-purple?style=for-the-badge" />
 </p>
 
+---
+
 <p align="center">
 Welcome to the official <strong>FamSync AI Wiki</strong>, your central hub for all documentation, guides, and technical resources.  
 <strong>FamSync AI</strong> transforms traditional family planners into a proactive, intelligent household ecosystem. 
 </p>
 
 >💡 **Mission:** "Technology should support families, not complicate their lives."
-
----
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=FamSync+AI;INTELLIGENT+HOUSEHOLD+ORGANIZER;POWERED+BY+MACHINE+LEARNING" alt="Typing SVG" />
