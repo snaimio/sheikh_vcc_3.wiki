@@ -2,22 +2,37 @@
 
 <h1 align="center">🤖 FamSync AI</h1>
 
-<p align="left">
-  A smart digital assistant designed to help families organize schedules, tasks, and daily routines through predictive intelligence. Welcome to the official <strong>FamSync AI Wiki</strong>, your central hub for all documentation, guides, and technical resources.  
-<strong>FamSync AI</strong> transforms traditional family planners into a proactive, intelligent household ecosystem. 
-</p>
-
->💡 <strong>Mission:</strong> Technology should support families, not complicate their lives. I achieve this through clean UI, accessible code, and a human-first approach to development.
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=FamSync+AI;INTELLIGENT+HOUSEHOLD+ORGANIZER;POWERED+BY+MACHINE+LEARNING" alt="Typing SVG" />
+  <strong>Transforming traditional family planners into a proactive, intelligent household ecosystem.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/INTELLIGENCE-NEURAL-0078D4?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/PLATFORM-MOBILE%20WEB-28a745?style=for-the-badge&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/DATABASE-REALTIME%20SYNC-ff8c00?style=for-the-badge&logo=icloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/LICENSE-MIT-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Intelligence-Neural_Network-36BCF7?style=flat-square&logo=openai&logoColor=white" alt="Intelligence" />
+  <img src="https://img.shields.io/badge/Platform-Mobile_Web-28a745?style=flat-square&logo=apple&logoColor=white" alt="Platform" />
+  <img src="https://img.shields.io/badge/Sync-Realtime-ff8c00?style=flat-square&logo=icloud&logoColor=white" alt="Sync" />
+  <img src="https://img.shields.io/badge/License-MIT-blueviolet?style=flat-square" alt="License" />
+</p>
+
+---
+
+### ✨ The Mission
+> "Technology should support families, not complicate their lives."
+> 
+> I achieve this through **clean UI**, **accessible code**, and a **human-first approach** to development.
+
+---
+
+### 🚀 Core Features
+* **🧠 Predictive Intelligence** – A smart digital assistant designed to help families organize schedules and routines.
+* **📱 Mobile-First & Responsive** – Optimized for a seamless user experience across all devices.
+* **🎨 Intuitive Minimalism** – Accessible interfaces designed specifically to reduce cognitive load.
+* **⚡ Real-Time Interaction** – Fast, client-side updates that make task management feel fluid.
+* **📈 Performance Tracking** – Integrated visual indicators to monitor completed tasks versus pending goals.
+
+---
+
+<p align="center">
+  Welcome to the <strong>FamSync AI Wiki</strong>, your central hub for all documentation and technical resources.
 </p>
 
 ---
