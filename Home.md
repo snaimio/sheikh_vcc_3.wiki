@@ -20,8 +20,6 @@
 
 ---
 
----
-
 ## 🚀 Core Features
 * **🧠 Predictive Intelligence** – A smart digital assistant designed to help families organize schedules and routines.
 * **📱 Mobile-First & Responsive** – Optimized for a seamless user experience across all devices.
