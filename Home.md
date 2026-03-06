@@ -15,8 +15,8 @@
   <img src="https://img.shields.io/badge/LICENSE-MIT-purple?style=for-the-badge" />
 </p>
 
-Welcome to the official **FamSync AI Wiki**, your central hub for **all documentation, guides, and technical resources**.  
-FamSync AI transforms traditional family planners into a **proactive, intelligent household ecosystem. 
+Welcome to the official **FamSync AI Wiki**, your central hub for all documentation, guides, and technical resources**.  
+FamSync AI transforms traditional family planners into a proactive, intelligent household ecosystem. 
 
 > 💡 **Mission:** "Technology should support families, not complicate their lives."
 
