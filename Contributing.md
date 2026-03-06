@@ -22,7 +22,15 @@ We value community contributions! To help improve FamSync AI:
 4. **Merge:** Submit a Pull Request for review.
 
 ---
+## Developed by
+
 <p align="center">
   <b>FamSync AI Documentation Hub</b> <br>
-  Developed by Sheikh Naim | triOS College | Mobile Web Developer Using AI Student <br>
+  <b>Sheikh Naim</b> | triOS College | Mobile Web Developer Using AI Student <br>
+</p>
+
+<p align="center">
+  <a href="https://github.com/snaimio">
+    <img src="https://img.shields.io/badge/GITHUB-PROFILE-36BCF7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  </a>
 </p>
